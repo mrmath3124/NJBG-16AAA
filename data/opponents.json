@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-11-28",
  "source": "MYHockey Rankings team pages",
  "note": "Scouting data for upcoming opponents, keyed by the opponent name used in schedule.json. Written by scripts/update_opponents.py. games rows: [date, opponent, goals for, goals against, OT/SO note]. Add your own talking points to notes; they are kept.",
  "teams": {
@@ -45,6 +45,52 @@
     ["2026-11-15", "Stateline Hawks 16U", 3, 1, ""],
     ["2026-11-21", "New Jersey Bandits 16U", 3, 2, ""],
     ["2026-11-22", "New York City Hockey Club 16U", 5, 0, ""]
+   ]
+  },
+  "Atlantic Coast Academy": {
+   "myhr_name": "Atlantic Coast Academy 16U",
+   "team_id": 39712,
+   "rating": 89.22,
+   "record": "17-15-0",
+   "gf": 64,
+   "ga": 75,
+   "ranks": [
+    "53rd USA Girls 16U All"
+   ],
+   "notes": [],
+   "games": [
+    ["2026-08-28", "Boston Hockey Group 16U", 4, 5, "OT"],
+    ["2026-08-28", "Boston Advantage (Blue) 16U", 1, 2, "SO"],
+    ["2026-08-29", "New Hampshire Mountain Cats 16U", 5, 1, ""],
+    ["2026-08-29", "Connecticut Jr Rangers 16U", 2, 1, ""],
+    ["2026-08-30", "Florida Alliance 16U", 3, 0, ""],
+    ["2026-09-20", "Valley Jr Warriors (Tier2) 19U", 0, 1, ""],
+    ["2026-09-26", "Connecticut Jr Rangers 16U", 2, 0, ""],
+    ["2026-09-26", "Connecticut Jr Rangers 16U", 0, 4, ""],
+    ["2026-10-03", "Lovell Academy Lions (Tier1) 16U", 0, 7, ""],
+    ["2026-10-03", "Connecticut Jr Rangers 16U", 3, 1, ""],
+    ["2026-10-10", "Rochester Jr Americans (Tier1) 16U", 6, 1, ""],
+    ["2026-10-11", "Pittsburgh Penguins Elite 16U", 1, 2, ""],
+    ["2026-10-11", "Bishop Kearney Selects 16U", 0, 9, ""],
+    ["2026-10-12", "Carolina Junior Canes (Tier1) 16U", 3, 0, ""],
+    ["2026-10-16", "Anaheim Lady Ducks (Tier1) 16U", 0, 1, ""],
+    ["2026-10-16", "HB Detroit (Tier1) 16U", 2, 1, ""],
+    ["2026-10-17", "Minnesota Prospects 16U", 0, 6, ""],
+    ["2026-10-18", "Sno-King Jr Thunderbirds (Tier1) 16U", 3, 0, ""],
+    ["2026-10-24", "Winchendon School 16U", 0, 1, "OT/SO"],
+    ["2026-10-25", "New Jersey Bandits 16U", 4, 3, ""],
+    ["2026-10-25", "New Jersey Bandits 16U", 2, 1, ""],
+    ["2026-10-31", "Princeton Tiger Lilies (Tier1) 16U", 2, 1, ""],
+    ["2026-10-31", "Princeton Tiger Lilies (Tier1) 16U", 4, 1, ""],
+    ["2026-11-01", "Norwich Hockey Club 19U", 5, 0, ""],
+    ["2026-11-06", "St Catharines Brock Jr Badgers U18 AA", 2, 1, "SO"],
+    ["2026-11-06", "Etobicoke Dolphins U18 AA", 0, 7, ""],
+    ["2026-11-07", "Carleton Place Cyclones U18 AA", 1, 4, ""],
+    ["2026-11-07", "Nepean Wildcats U18 AA", 2, 3, ""],
+    ["2026-11-13", "Detroit Belle Tire (Tier1) 16U", 4, 3, "SO"],
+    ["2026-11-13", "Detroit Little Caesars (Tier1) 16U", 0, 2, ""],
+    ["2026-11-14", "LA Lions 16U", 3, 0, ""],
+    ["2026-11-14", "Detroit Belle Tire (Tier1) 16U", 0, 6, ""]
    ]
   }
  }
