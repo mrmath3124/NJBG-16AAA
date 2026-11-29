@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "source": "MYHockey Rankings team pages",
  "note": "Scouting data for upcoming opponents, keyed by the opponent name used in schedule.json. Written by scripts/update_opponents.py. games rows: [date, opponent, goals for, goals against, OT/SO note]. Add your own talking points to notes; they are kept.",
  "teams": {
@@ -91,6 +91,51 @@
     ["2026-11-13", "Detroit Little Caesars (Tier1) 16U", 0, 2, ""],
     ["2026-11-14", "LA Lions 16U", 3, 0, ""],
     ["2026-11-14", "Detroit Belle Tire (Tier1) 16U", 0, 6, ""]
+   ]
+  },
+  "NJ Colonials": {
+   "myhr_name": "New Jersey Colonials (Tier1) 16U",
+   "team_id": 10801,
+   "rating": 89.24,
+   "record": "5-18-7",
+   "gf": 42,
+   "ga": 84,
+   "ranks": [
+    "40th USA Girls 16U Tier 1",
+    "51st USA Girls 16U All"
+   ],
+   "notes": [],
+   "games": [
+    ["2026-09-04", "Minnesota Jr Whitecaps (Black) 16U", 0, 10, ""],
+    ["2026-09-04", "East Coast Wizards (Major1) 16U", 1, 9, ""],
+    ["2026-09-05", "Detroit Little Caesars (Tier1) 16U", 0, 4, ""],
+    ["2026-09-05", "St Louis Blues 16U", 0, 2, ""],
+    ["2026-09-06", "HB Detroit (Tier1) 16U", 6, 0, ""],
+    ["2026-09-11", "Toronto Leaside Wildcats U18 AA", 0, 3, ""],
+    ["2026-09-11", "East Ottawa Stars U18 AA", 0, 3, ""],
+    ["2026-09-12", "Peterborough Ice Kats U18 AA", 1, 4, ""],
+    ["2026-09-12", "Lac St Louis Warriors U18 AAA", 2, 2, "OT"],
+    ["2026-09-13", "Bourget College Girls (Prep) U18", 2, 2, "OT"],
+    ["2026-09-26", "Skaneateles Lakers 16U", 4, 1, ""],
+    ["2026-09-26", "Skaneateles Lakers 16U", 3, 3, ""],
+    ["2026-09-27", "Skaneateles Lakers 16U", 1, 1, ""],
+    ["2026-10-04", "Connecticut Polar Bears (Prep) 16U", 1, 4, ""],
+    ["2026-10-10", "Princeton Tiger Lilies (Tier1) 16U", 4, 3, "OT"],
+    ["2026-10-11", "Princeton Tiger Lilies (Tier1) 16U", 3, 3, "OT"],
+    ["2026-10-16", "Minnesota Elite (Gold) 16U", 1, 7, ""],
+    ["2026-10-17", "Team Colorado 16U", 0, 2, ""],
+    ["2026-10-17", "Windy City Storm 16U", 1, 1, ""],
+    ["2026-10-18", "St Louis Blues 16U", 0, 1, ""],
+    ["2026-10-24", "Philadelphia Jr Flyers (Tier1) 16U", 0, 2, ""],
+    ["2026-10-25", "Philadelphia Jr Flyers (Tier1) 16U", 0, 3, ""],
+    ["2026-11-06", "Ayr Rockets U18 AA", 2, 3, ""],
+    ["2026-11-06", "San Jose Jr Sharks 16U", 1, 2, "SO"],
+    ["2026-11-07", "Scarborough Sharks U18 AA", 1, 3, ""],
+    ["2026-11-07", "Rochester Jr Americans (Tier1) 16U", 2, 1, "SO"],
+    ["2026-11-14", "Connecticut Jr Rangers 16U", 0, 2, ""],
+    ["2026-11-14", "Connecticut Jr Rangers 16U", 5, 1, ""],
+    ["2026-11-21", "Washington Pride 16U", 1, 1, ""],
+    ["2026-11-21", "Washington Pride 16U", 0, 1, ""]
    ]
   }
  }
