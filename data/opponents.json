@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "source": "MYHockey Rankings team pages",
  "note": "Scouting data for upcoming opponents, keyed by the opponent name used in schedule.json. Written by scripts/update_opponents.py. games rows: [date, opponent, goals for, goals against, OT/SO note]. Add your own talking points to notes; they are kept.",
  "teams": {
@@ -96,13 +96,13 @@
   "NJ Colonials": {
    "myhr_name": "New Jersey Colonials (Tier1) 16U",
    "team_id": 10801,
-   "rating": 89.24,
+   "rating": 89.08,
    "record": "5-18-7",
    "gf": 42,
    "ga": 84,
    "ranks": [
     "40th USA Girls 16U Tier 1",
-    "51st USA Girls 16U All"
+    "53rd USA Girls 16U All"
    ],
    "notes": [],
    "games": [
