@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "source": "MYHockey Rankings team pages",
  "note": "Scouting data for upcoming opponents, keyed by the opponent name used in schedule.json. Written by scripts/update_opponents.py. games rows: [date, opponent, goals for, goals against, OT/SO note]. Add your own talking points to notes; they are kept.",
  "teams": {
@@ -51,9 +51,9 @@
    "myhr_name": "Atlantic Coast Academy 16U",
    "team_id": 39712,
    "rating": 89.1,
-   "record": "18-16-0",
-   "gf": 69,
-   "ga": 79,
+   "record": "19-17-0",
+   "gf": 71,
+   "ga": 81,
    "ranks": [
     "52nd USA Girls 16U All"
    ],
@@ -92,15 +92,17 @@
     ["2026-11-14", "LA Lions 16U", 3, 0, ""],
     ["2026-11-14", "Detroit Belle Tire (Tier1) 16U", 0, 6, ""],
     ["2026-12-04", "St Louis Blues 16U", 3, 4, "OT/SO"],
-    ["2026-12-04", "Team Alaska 16U", 2, 0, ""]
+    ["2026-12-04", "Team Alaska 16U", 2, 0, ""],
+    ["2026-12-05", "Fox Motors (Tier1) 16U", 0, 1, ""],
+    ["2026-12-05", "Milwaukee Jr Admirals 16U", 2, 1, "OT"]
    ]
   },
   "NJ Colonials": {
    "myhr_name": "New Jersey Colonials (Tier1) 16U",
    "team_id": 10801,
    "rating": 89.08,
-   "record": "5-18-7",
-   "gf": 42,
+   "record": "7-18-7",
+   "gf": 48,
    "ga": 84,
    "ranks": [
     "40th USA Girls 16U Tier 1",
@@ -137,7 +139,9 @@
     ["2026-11-14", "Connecticut Jr Rangers 16U", 0, 2, ""],
     ["2026-11-14", "Connecticut Jr Rangers 16U", 5, 1, ""],
     ["2026-11-21", "Washington Pride 16U", 1, 1, ""],
-    ["2026-11-21", "Washington Pride 16U", 0, 1, ""]
+    ["2026-11-21", "Washington Pride 16U", 0, 1, ""],
+    ["2026-12-05", "Connecticut Jr Rangers 16U", 4, 0, ""],
+    ["2026-12-06", "Philadelphia Jr Flyers (Tier1) 16U", 2, 0, ""]
    ]
   }
  }
