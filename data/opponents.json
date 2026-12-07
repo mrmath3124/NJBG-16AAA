@@ -1,59 +1,15 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "source": "MYHockey Rankings team pages",
  "note": "Scouting data for upcoming opponents, keyed by the opponent name used in schedule.json. Written by scripts/update_opponents.py. games rows: [date, opponent, goals for, goals against, OT/SO note]. Add your own talking points to notes; they are kept.",
  "teams": {
-  "Team Long Island": {
-   "myhr_name": "Team Long Island 16U",
-   "team_id": 34160,
-   "rating": 89.24,
-   "record": "21-7-1",
-   "gf": 89,
-   "ga": 51,
-   "ranks": [
-    "10th USA Girls 16U Tier 2",
-    "50th USA Girls 16U All"
-   ],
-   "notes": [],
-   "games": [
-    ["2026-08-28", "Boston Advantage (White) 16U", 4, 0, ""],
-    ["2026-08-28", "Seacoast Spartans (Gold) 16U", 5, 1, ""],
-    ["2026-08-29", "Carolina Junior Canes (Tier1) 16U", 3, 2, ""],
-    ["2026-08-29", "Connecticut Polar Bears (Minor1) 16U", 0, 3, ""],
-    ["2026-08-30", "Utah Lady Grizzlies (Black) 16U", 4, 0, ""],
-    ["2026-09-04", "Buffalo Jr Sabres 16U", 2, 1, ""],
-    ["2026-09-04", "Milwaukee Jr Admirals 16U", 2, 5, ""],
-    ["2026-09-05", "North Suburban Wings (Red) 16U", 5, 1, ""],
-    ["2026-09-05", "Massachusetts Spitfires (Major1) 16U", 1, 2, ""],
-    ["2026-09-06", "San Jose Jr Sharks 16U", 3, 4, ""],
-    ["2026-09-27", "Princeton Tiger Lilies (Tier1) 16U", 2, 6, ""],
-    ["2026-09-27", "Princeton Tiger Lilies (Tier1) 16U", 3, 3, "OT"],
-    ["2026-10-04", "Connecticut Ice Cats (Tier2) 16U", 4, 1, ""],
-    ["2026-10-04", "Connecticut Ice Cats (Tier2) 16U", 1, 0, ""],
-    ["2026-10-10", "Boston Advantage (Blue) 16U", 5, 4, ""],
-    ["2026-10-10", "Rome Grizzlies 16U", 4, 0, ""],
-    ["2026-10-11", "Connecticut Jr Rangers 16U", 2, 1, ""],
-    ["2026-10-11", "Skaneateles Lakers 16U", 4, 1, ""],
-    ["2026-10-12", "New Jersey Bandits 16U", 3, 4, ""],
-    ["2026-10-18", "New Jersey Bandits 16U", 3, 2, ""],
-    ["2026-10-24", "Princeton Tiger Lilies (Tier1) 16U", 4, 1, ""],
-    ["2026-10-25", "Hartford Jr Wolfpack 16U", 5, 0, ""],
-    ["2026-11-06", "Etobicoke Dolphins U18 AA", 0, 2, ""],
-    ["2026-11-06", "Carleton Place Cyclones U18 AA", 3, 1, ""],
-    ["2026-11-07", "St Catharines Brock Jr Badgers U18 AA", 4, 2, ""],
-    ["2026-11-07", "Scarborough Sharks U18 AA", 2, 1, "SO"],
-    ["2026-11-15", "Stateline Hawks 16U", 3, 1, ""],
-    ["2026-11-21", "New Jersey Bandits 16U", 3, 2, ""],
-    ["2026-11-22", "New York City Hockey Club 16U", 5, 0, ""]
-   ]
-  },
   "Atlantic Coast Academy": {
    "myhr_name": "Atlantic Coast Academy 16U",
    "team_id": 39712,
    "rating": 89.1,
-   "record": "19-17-0",
-   "gf": 71,
-   "ga": 81,
+   "record": "19-18-0",
+   "gf": 73,
+   "ga": 86,
    "ranks": [
     "52nd USA Girls 16U All"
    ],
@@ -94,7 +50,8 @@
     ["2026-12-04", "St Louis Blues 16U", 3, 4, "OT/SO"],
     ["2026-12-04", "Team Alaska 16U", 2, 0, ""],
     ["2026-12-05", "Fox Motors (Tier1) 16U", 0, 1, ""],
-    ["2026-12-05", "Milwaukee Jr Admirals 16U", 2, 1, "OT"]
+    ["2026-12-05", "Milwaukee Jr Admirals 16U", 2, 1, "OT"],
+    ["2026-12-06", "Dallas Stars Elite 16U", 2, 5, ""]
    ]
   },
   "NJ Colonials": {
