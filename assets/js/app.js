@@ -512,7 +512,8 @@
     });
     renderGoalies();
     var sn = $('skaters-note');
-    sn.append((D.skaters.source_label || 'League stats') + (D.skaters.updated ? ', updated ' + day(D.skaters.updated) : '') + '. ');
+    sn.append((D.skaters.source_label || 'League stats') + (D.skaters.updated ? ', updated ' + day(D.skaters.updated) : '') + '. ' +
+      ((D.skaters.players || []).some(function (p) { return p.parents; }) ? 'Tap a name to see her parents. ' : ''));
     if (D.skaters.source_url) sn.appendChild(el('a', { href: D.skaters.source_url, rel: 'noopener', target: '_blank', text: 'Source' }));
   }
   /* ---------- goalies ----------
@@ -571,10 +572,8 @@
       var t;
       if (g.log.length) t = gStats(g.log);
       else t = { gp: g.gp, sa: g.sa, ga: g.ga, sv: g.sa ? (g.sa - g.ga) / g.sa : null, gaa: g.full_games ? g.ga / g.full_games : g.gp ? g.ga / g.gp : null };
-      gb.appendChild(el('tr', null, [
-        el('td', { cls: 'l', text: gName(g) }), el('td', { text: String(t.gp) }), el('td', { text: String(t.sa) }),
-        el('td', { text: String(t.ga) }), el('td', { text: sv3(t.sv) }), el('td', { text: t.gaa == null ? '—' : t.gaa.toFixed(2) })
-      ]));
+      addRow(gb, g, [el('td', { text: String(t.gp) }), el('td', { text: String(t.sa) }),
+        el('td', { text: String(t.ga) }), el('td', { text: sv3(t.sv) }), el('td', { text: t.gaa == null ? '—' : t.gaa.toFixed(2) })]);
     });
     $('goalies-note').textContent = (D.goalies.source_label || '') + (D.goalies.updated ? ', updated ' + day(D.goalies.updated) : '') +
       '. GA is the actual goals scored while each goalie was in net. Our goalies split most games, so GAA counts a split game as half a game.';
@@ -636,10 +635,27 @@
     $('goalie-logs-wrap').hidden = !withLog.length;
   }
 
+  /* A player row whose name opens a line with her parents' first names: hover shows them too (title), tap or click
+     toggles the line, which works on phones. Open lines stay open when the table is re-sorted. */
+  var openWho = {};
+  function parentsText(x) { return (/&|\band\b/.test(x) ? 'Parents: ' : 'Parent: ') + x; }
+  function addRow(tb, p, cells) {
+    var label = (p.number ? '#' + p.number + ' ' : '') + p.name, key = String(p.number) + p.name;
+    if (!p.parents) { tb.appendChild(el('tr', null, [el('td', { cls: 'l', text: label })].concat(cells))); return; }
+    var info = el('tr', { cls: 'who-line' }, [el('td', { cls: 'l', colspan: String(cells.length + 1), text: parentsText(p.parents) })]);
+    info.hidden = !openWho[key];
+    var b = el('button', { type: 'button', cls: 'who', title: parentsText(p.parents), 'aria-expanded': String(!!openWho[key]), text: label });
+    b.addEventListener('click', function () {
+      openWho[key] = !openWho[key]; info.hidden = !openWho[key]; b.setAttribute('aria-expanded', String(openWho[key]));
+    });
+    tb.appendChild(el('tr', null, [el('td', { cls: 'l' }, [b])].concat(cells)));
+    tb.appendChild(info);
+  }
+
   function drawSkaters() {
     var tb = $('skaters').querySelector('tbody'); tb.replaceChildren();
     var ps = (D.skaters.players || []).slice();
-    if (!ps.length) { tb.appendChild(el('tr', null, [el('td', { cls: 'l muted', colspan: '6', text: 'Player stats are on the way.' })])); return; }
+    if (!ps.length) { tb.appendChild(el('tr', null, [el('td', { cls: 'l muted', colspan: '5', text: 'Player stats are on the way.' })])); return; }
     ps.forEach(function (p) { p.pts = (p.g || 0) + (p.a || 0); });
     ps.sort(function (a, b) {
       var x = a[sortKey], y = b[sortKey];
@@ -647,11 +663,8 @@
       return sortDir * ((x || 0) - (y || 0)) || String(a.name).localeCompare(String(b.name));
     });
     ps.forEach(function (p) {
-      tb.appendChild(el('tr', null, [
-        el('td', { cls: 'l', text: (p.number ? '#' + p.number + ' ' : '') + p.name }), el('td', { text: String(p.gp || 0) }),
-        el('td', { text: String(p.g || 0) }), el('td', { text: String(p.a || 0) }), el('td', { text: String(p.pts) }),
-        el('td', { text: p.pm == null ? '—' : p.pm > 0 ? '+' + p.pm : String(p.pm) })
-      ]));
+      addRow(tb, p, [el('td', { text: String(p.gp || 0) }), el('td', { text: String(p.g || 0) }),
+        el('td', { text: String(p.a || 0) }), el('td', { text: String(p.pts) })]);
     });
   }
 
