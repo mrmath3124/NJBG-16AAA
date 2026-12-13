@@ -168,3 +168,10 @@ details.log[open] summary { border-bottom: 1px solid var(--line); }
 .t.tight td.wrap { min-width: 8.5rem; }
 .t.tight .sub { display: block; }
 .card.tiers { padding: 12px; }
+/* Tap a player for her parents' first names */
+.t button.who { all: unset; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; min-height: 28px; border-bottom: 1px dotted var(--line-strong); }
+.t button.who::after { content: ""; width: 6px; height: 6px; border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted); transform: rotate(45deg) translateY(-2px); }
+.t button.who[aria-expanded="true"]::after { transform: rotate(-135deg) translateY(-1px); }
+.t button.who:hover { color: var(--mag-text); }
+.t button.who:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.t tr.who-line td { background: var(--s2); color: var(--muted); font-size: 13px; padding-top: 6px; padding-bottom: 6px; white-space: normal; }
