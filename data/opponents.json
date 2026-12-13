@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-12",
  "source": "MYHockey Rankings team pages",
  "note": "Scouting data for upcoming opponents, keyed by the opponent name used in schedule.json. Written by scripts/update_opponents.py. games rows: [date, opponent, goals for, goals against, OT/SO note]. Add your own talking points to notes; they are kept.",
  "teams": {
@@ -7,9 +7,9 @@
    "myhr_name": "Atlantic Coast Academy 16U",
    "team_id": 39712,
    "rating": 89.29,
-   "record": "19-18-0",
-   "gf": 73,
-   "ga": 86,
+   "record": "19-19-0",
+   "gf": 74,
+   "ga": 89,
    "ranks": [
     "47th USA Girls 16U All"
    ],
@@ -51,7 +51,8 @@
     ["2026-12-04", "Team Alaska 16U", 2, 0, ""],
     ["2026-12-05", "Fox Motors (Tier1) 16U", 0, 1, ""],
     ["2026-12-05", "Milwaukee Jr Admirals 16U", 2, 1, "OT"],
-    ["2026-12-06", "Dallas Stars Elite 16U", 2, 5, ""]
+    ["2026-12-06", "Dallas Stars Elite 16U", 2, 5, ""],
+    ["2026-12-11", "Winchendon School 16U", 1, 3, ""]
    ]
   },
   "NJ Colonials": {
