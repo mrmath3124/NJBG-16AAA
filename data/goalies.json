@@ -1,10 +1,11 @@
 {
- "updated": "2026-11-21",
+ "updated": "2026-12-13",
  "source_label": "Team goalie stat sheet",
  "goalies": [
   {
    "name": "Aubrianna J.",
    "number": 31,
+   "parents": "Angela & Mark",
    "games": [
     {"date": "2026-08-28", "opp": "Boston Advantage (Blue) 16U", "score": "2-1", "sa": 16, "ga": 1},
     {"date": "2026-08-28", "opp": "Carolina Junior Canes (Tier1) 16U", "score": "4-0", "sa": 7, "ga": 0},
@@ -34,12 +35,16 @@
     {"date": "2026-11-07", "opp": "Connecticut Jr Rangers 16U", "score": "2-3", "sa": 13, "ga": 1},
     {"date": "2026-11-07", "opp": "St Catharines Brock Jr Badgers U18 AA", "score": "2-3", "sa": 12, "ga": 1},
     {"date": "2026-11-14", "opp": "Stateline Hawks 16U", "score": "3-0", "sa": 2, "ga": 0},
-    {"date": "2026-11-15", "opp": "Skaneateles Lakers 16U", "score": "6-2", "sa": 35, "ga": 2, "full": true}
+    {"date": "2026-11-15", "opp": "Skaneateles Lakers 16U", "score": "6-2", "sa": 35, "ga": 2, "full": true},
+    {"date": "2026-11-21", "opp": "Team Long Island 16U", "score": "2-3", "sa": 11, "ga": 1},
+    {"date": "2026-11-22", "opp": "Princeton Tiger Lilies (Tier1) 16U", "score": "3-0", "sa": 16, "ga": 0, "full": true},
+    {"date": "2026-12-06", "opp": "Team Long Island 16U", "score": "2-3", "sa": 39, "ga": 3, "full": true}
    ]
   },
   {
    "name": "Shayne H.",
    "number": 30,
+   "parents": "Angela & Dean",
    "games": [
     {"date": "2026-08-28", "opp": "Boston Advantage (Blue) 16U", "score": "2-1", "sa": 7, "ga": 0},
     {"date": "2026-08-28", "opp": "Carolina Junior Canes (Tier1) 16U", "score": "4-0", "sa": 5, "ga": 0},
@@ -67,7 +72,10 @@
     {"date": "2026-11-07", "opp": "Connecticut Jr Rangers 16U", "score": "2-3", "sa": 16, "ga": 1},
     {"date": "2026-11-07", "opp": "St Catharines Brock Jr Badgers U18 AA", "score": "2-3", "sa": 17, "ga": 2},
     {"date": "2026-11-14", "opp": "Stateline Hawks 16U", "score": "3-0", "sa": 5, "ga": 0},
-    {"date": "2026-11-15", "opp": "Skaneateles Lakers 16U", "score": "5-5", "sa": 25, "ga": 5, "full": true}
+    {"date": "2026-11-15", "opp": "Skaneateles Lakers 16U", "score": "5-5", "sa": 26, "ga": 5, "full": true},
+    {"date": "2026-11-21", "opp": "Team Long Island 16U", "score": "2-3", "sa": 17, "ga": 2},
+    {"date": "2026-11-22", "opp": "Princeton Tiger Lilies (Tier1) 16U", "score": "1-2", "sa": 33, "ga": 2, "full": true},
+    {"date": "2026-12-06", "opp": "Team Long Island 16U", "score": "3-1", "sa": 39, "ga": 1, "full": true}
    ]
   }
  ]
