@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-15",
  "source": "MYHockey Rankings team pages",
  "note": "Scouting data for upcoming opponents, keyed by the opponent name used in schedule.json. Written by scripts/update_opponents.py. games rows: [date, opponent, goals for, goals against, OT/SO note]. Add your own talking points to notes; they are kept.",
  "teams": {
@@ -7,8 +7,8 @@
    "myhr_name": "New Jersey Colonials (Tier1) 16U",
    "team_id": 10801,
    "rating": 89.29,
-   "record": "9-18-7",
-   "gf": 54,
+   "record": "8-18-7",
+   "gf": 50,
    "ga": 88,
    "ranks": [
     "38th USA Girls 16U Tier 1",
@@ -46,7 +46,6 @@
     ["2026-11-14", "Connecticut Jr Rangers 16U", 5, 1, ""],
     ["2026-11-21", "Washington Pride 16U", 1, 1, ""],
     ["2026-11-21", "Washington Pride 16U", 0, 1, ""],
-    ["2026-12-05", "Connecticut Jr Rangers 16U", 4, 0, ""],
     ["2026-12-06", "Philadelphia Jr Flyers (Tier1) 16U", 2, 0, ""],
     ["2026-12-12", "Princeton Tiger Lilies (Tier1) 16U", 2, 1, "OT"],
     ["2026-12-13", "New Jersey Bandits 16U", 4, 3, ""]
