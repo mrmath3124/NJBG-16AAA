@@ -56,13 +56,17 @@ def today_eastern():
 
 
 def targets(schedule, today, window=WINDOW_DAYS):
-    """Opponent names to scout, in game order: everyone in the window, plus the next game."""
+    """Opponent names to scout, in game order: everyone in the window, plus the next game day and the one after it.
+
+    The site moves on to the following game a few hours after a game starts, but this runs once in the morning,
+    so on a game day it also builds notes for the next game day after today (it may be weeks away)."""
     t0, t1 = today.isoformat(), (today + dt.timedelta(days=window)).isoformat()
     games = sorted((g for g in schedule.get("games", []) if g.get("date", "") >= t0 and g.get("opponent")),
                    key=lambda g: g["date"])
+    next_days = {g["date"] for g in games[:1]} | {g["date"] for g in [x for x in games if x["date"] > t0][:1]}
     out = []
-    for i, g in enumerate(games):
-        if (i == 0 or g["date"] <= t1) and g["opponent"] not in out:
+    for g in games:
+        if (g["date"] <= t1 or g["date"] in next_days) and g["opponent"] not in out:
             out.append(g["opponent"])
     return out
 
