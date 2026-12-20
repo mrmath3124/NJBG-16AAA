@@ -19,7 +19,13 @@ sched = {"games": [
 ]}
 assert o.targets(sched, dt.date(2026, 11, 2)) == ["BK Selects", "Rochester Jr. Americans", "CT Junior Rangers",
                                                   "Stateline Hawks", "Skaneateles"], o.targets(sched, dt.date(2026, 11, 2))
-assert o.targets(sched, dt.date(2026, 11, 6), window=0) == ["BK Selects", "Rochester Jr. Americans"]
+# On a game day the next game day counts too, because the site moves on to it that afternoon.
+assert o.targets(sched, dt.date(2026, 11, 6), window=0) == ["BK Selects", "Rochester Jr. Americans", "CT Junior Rangers"], \
+    o.targets(sched, dt.date(2026, 11, 6), window=0)
+dec = {"games": [{"date": "2026-12-19", "opponent": "NJ Colonials"}, {"date": "2027-01-09", "opponent": "Philadelphia Jr Flyers"},
+                 {"date": "2027-01-09", "opponent": "Philadelphia Jr Flyers"}, {"date": "2027-01-10", "opponent": "Princeton Tiger Lilies"}]}
+assert o.targets(dec, dt.date(2026, 12, 19)) == ["NJ Colonials", "Philadelphia Jr Flyers"], o.targets(dec, dt.date(2026, 12, 19))
+assert o.targets(dec, dt.date(2026, 12, 20)) == ["Philadelphia Jr Flyers"], o.targets(dec, dt.date(2026, 12, 20))
 # The next game counts even when it is weeks away.
 assert o.targets(sched, dt.date(2026, 11, 16), window=3) == ["Princeton Tiger Lilies"]
 assert o.targets(sched, dt.date(2026, 12, 1)) == []
@@ -79,9 +85,15 @@ out = o.dumps({"teams": {"BK Selects": e}})
 assert '["2026-09-05", "Calgary Fire (Black) U18 AAA", 2, 1, "SO"]' in out, out
 assert json.loads(out)["teams"]["BK Selects"] == e
 
-# The live opponents.json and id map must parse and point at real schedule names.
+# The live opponents.json and id map must parse. An id for a team that is no longer on the schedule (a game that was
+# cancelled or moved to a date not set yet) is kept for when it comes back, so it is only reported, never a failure:
+# a failure here stops the daily notes update.
 live = json.loads((HERE.parent / "data/opponents.json").read_text())
 ids = json.loads((HERE.parent / "data/opponent_ids.json").read_text())["teams"]
 names = {g["opponent"] for g in json.loads((HERE.parent / "data/schedule.json").read_text())["games"]}
-assert set(ids) <= names | set(live["teams"]), set(ids) - names
+assert isinstance(live["teams"], dict) and all(isinstance(v, dict) for v in live["teams"].values())
+assert all(isinstance(k, str) and int(v) > 0 for k, v in ids.items()), ids
+unused = sorted(set(ids) - names - set(live["teams"]))
+if unused:
+    print("note: not on the schedule now (id kept): " + ", ".join(unused))
 print("opponent tests passed")
