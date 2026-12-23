@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-23",
  "source": "MYHockey Rankings team pages",
  "note": "Scouting data for upcoming opponents, keyed by the opponent name used in schedule.json. Written by scripts/update_opponents.py. games rows: [date, opponent, goals for, goals against, OT/SO note]. Add your own talking points to notes; they are kept.",
  "teams": {
   "Philadelphia Jr Flyers": {
    "myhr_name": "Philadelphia Jr Flyers (Tier1) 16U",
    "team_id": 24455,
-   "rating": 93.37,
+   "rating": 93.33,
    "record": "34-8-4",
    "gf": 161,
    "ga": 51,
